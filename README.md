@@ -1,3 +1,6 @@
+# update 2026.4.14 I going to reproduce this project with python technique stack, so this project just abandon :(
+, this is a uncompleted version, but you can still use it for further immplement cuz bacially it is capatible with extension in community, but tokens are tooooo expensive and thes illusion just can hardly be handle, sometime th story just really hard to get to the end if dont jump out of your charactor and give some prompts. I decide to built a RAG version.
+
 # SillyTavern Multiplayer - 多人联机 TRPG 版本
 
 基于 [SillyTavern](https://github.com/SillyTavern/SillyTavern) 开发的多人联机 TRPG 扩展版本，让你和朋友们可以一起进行角色扮演游戏。
